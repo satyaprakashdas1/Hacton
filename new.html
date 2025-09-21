@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Compass</title>
+    <link rel="stylesheet" href="styel.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Career Compass 🧭</h1>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Your Personalized Path to a Dream Career</h2>
+            <p>Assess your skills, explore new opportunities, and get a tailored roadmap for your professional growth.</p>
+            <button id="startBtn">Get Started</button>
+        </section>
+
+        <section id="assessment" class="hidden">
+            <h2>Skills Assessment</h2>
+            <p>Rate your confidence in the following areas from 1 (Low) to 5 (High).</p>
+            <form id="assessmentForm">
+                <div class="form-group">
+                    <label for="problemSolving">Problem Solving & Logic</label>
+                    <input type="range" id="problemSolving" min="1" max="5" value="3">
+                </div>
+                <div class="form-group">
+                    <label for="creativity">Creativity & Design</label>
+                    <input type="range" id="creativity" min="1" max="5" value="3">
+                </div>
+                <div class="form-group">
+                    <label for="communication">Communication & Teamwork</label>
+                    <input type="range" id="communication" min="1" max="5" value="3">
+                </div>
+                <button type="submit">See My Recommendation</button>
+            </form>
+        </section>
+
+        <section id="results" class="hidden">
+            <h2>Your Suggested Path</h2>
+            <p id="resultsText"></p>
+            <button id="restartBtn">Start Over</button>
+        </section>
+    </main>
+
+    <script src="new.js"></script>
+</body>
+</html>
